@@ -5,7 +5,7 @@ on: [push, workflow_dispatch]
 
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
-  RESOURCE-GROUP: az2006-rg
+  RESOURCE-GROUP: az2026-rg
   LOCATION: Brazilsouth
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 966cd3da-10f9-47e7-aea9-637be02e798d
